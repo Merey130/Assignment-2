@@ -25,7 +25,7 @@ public class Book {
         return title;
     }
     public void setTitle(String title) {
-        if (title!=null || !title.trim().isEmpty()) {
+        if (title!=null && !title.trim().isEmpty()) {
         this.title=title;
         } else{
             throw new IllegalArgumentException("Title must not be null or empty");
@@ -35,7 +35,7 @@ public class Book {
         return author;
     }
     public void setAuthor(String author) {
-        if (author!=null || !author.trim().isEmpty()) {
+        if (author!=null && !author.trim().isEmpty()) {
             this.author=author;
         } else{
             throw new IllegalArgumentException("Author must not be null or empty");
@@ -46,7 +46,7 @@ public class Book {
     }
     public void setYear(int year) {
         int currentYear = 2025;
-        if (1500 <= year || year<= currentYear) {
+        if (1500 <= year && year<= currentYear) {
             this.year=year;
         }
         else {

@@ -1,18 +1,15 @@
 public class Main {
     public static void main(String[] args) {
-        Rectangle r1 = new Rectangle(12.5, 4.0);
-        System.out.println(r1.toString());
-        System.out.println("Area: " + r1.area());
-        System.out.println("Perimeter: " + r1.perimeter());
+        Servicable s1 = new Car("Lexus", 2025, 256000.0, 4);
+        Servicable s2 = new Bus("Volvo Bus", 2018, 60000.0, 50);
 
-        Book Book1 = new Book("My life", "T.Merey", 2008);
-        System.out.println( Book1);
-        Book1.markAsBorrowed();
-        System.out.println("After borrowing: " + Book1.isAvailable());
-
-
-        LibraryApp myApp = new LibraryApp();
-        myApp.run();
-        }
+        System.out.println("Service check");
+        s1.performService();
+        System.out.println("Interval: " + s1.getServiceIntervalKm() + " km");
+        s2.performService();
+        System.out.println("Interval: " + s2.getServiceIntervalKm() + " km");
+        FleetApp app = new FleetApp();
+        app.run();
     }
 
+}

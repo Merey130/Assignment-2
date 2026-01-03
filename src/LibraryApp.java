@@ -75,6 +75,7 @@ public class LibraryApp {
         System.out.println("Book added!");
     }
 
+
     private void searchBooks() {
         System.out.print("Enter part of title_ to search: ");
         String search = scanner.nextLine().toLowerCase();
@@ -85,7 +86,7 @@ public class LibraryApp {
             if (titleInLower.contains(search)) {
                 System.out.println(b.toString());
                 found = true;
-                if (found == false) {
+                if (!found) {
                     System.out.println("No books found.");
                 }
             }

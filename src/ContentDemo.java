@@ -93,10 +93,10 @@ public class ContentDemo {
     public static void main(String[] args) {
         List<ContentItem> items = new ArrayList<>();
 
-        items.add(new VideoLecture("Java Basics", 2023, 120, "HD"));
-        items.add(new VideoLecture("Assembly Intro", 2024, 90, "4K"));
+        items.add(new VideoLecture("My life", 2008, 8365700, "HD"));
+        items.add(new VideoLecture("Alone", 2005, 90, "4K"));
         items.add(new PodcastEpisode("Tech Talk", 2022, 45, "Alice"));
-        items.add(new PodcastEpisode("Code Stories", 2025, 60, "Bob"));
+        items.add(new PodcastEpisode("AITU", 2025, 60, "Bob"));
 
         int currentYear = java.time.Year.now().getValue();
 
